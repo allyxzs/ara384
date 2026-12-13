@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Koka 3.2.9 (release oficial)
+        run: |
+          curl -sL -o /tmp/koka.tar.gz \
+            https://github.com/koka-lang/koka/releases/download/v3.2.9/koka-v3.2.9-linux-x64.tar.gz
+          mkdir -p "$HOME/koka-ara384"
+          tar xzf /tmp/koka.tar.gz -C "$HOME/koka-ara384" --no-same-owner
+          "$HOME/koka-ara384/bin/koka" --version --console=raw | head -n 1
+      - name: Testes
+        run: |
+          chmod +x bin/ara384
+          ./bin/ara384 --version
+          sh tests/testes.sh
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara384 grafico > assets/grafico.svg
+          git diff --exit-code assets/grafico.svg
