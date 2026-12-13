@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f4f1e8"/>
+<text x="24" y="36" font-size="20" font-family="monospace" fill="#2b2b26">ARA 384 — q^2|x - p/q| dos convergentes</text>
+<text x="24" y="58" font-size="13" font-family="monospace" fill="#55534a">menor = melhor aproximação; linha tracejada = teto de Hurwitz 1/raiz5</text>
+<line x1="400.4" y1="76" x2="400.4" y2="410" stroke="#a33b2e" stroke-dasharray="5 4"/>
+<rect x="150" y="84" width="34.7" height="16" fill="#3d5a73"/><text x="146" y="97" text-anchor="end" font-size="12">pi 22/7</text><text x="190.7" y="97" font-size="12">0.061960</text>
+<rect x="150" y="112" width="523.6" height="16" fill="#3d5a73"/><text x="146" y="125" text-anchor="end" font-size="12">pi 333/106</text><text x="679.6" y="125" font-size="12">0.935056</text>
+<rect x="150" y="140" width="1.9" height="16" fill="#3d5a73"/><text x="146" y="153" text-anchor="end" font-size="12">pi 355/113</text><text x="157.9" y="153" font-size="12">0.003406</text>
+<rect x="150" y="180" width="250.3" height="16" fill="#a33b2e"/><text x="146" y="193" text-anchor="end" font-size="12">phi 34/21</text><text x="406.3" y="193" font-size="12">0.447011</text>
+<rect x="150" y="208" width="250.4" height="16" fill="#a33b2e"/><text x="146" y="221" text-anchor="end" font-size="12">phi 89/55</text><text x="406.4" y="221" font-size="12">0.447184</text>
+<rect x="150" y="248" width="198.0" height="16" fill="#4c6b4f"/><text x="146" y="261" text-anchor="end" font-size="12">raiz2 99/70</text><text x="354.0" y="261" font-size="12">0.353544</text>
+<rect x="150" y="276" width="198.0" height="16" fill="#4c6b4f"/><text x="146" y="289" text-anchor="end" font-size="12">raiz2 1393/985</text><text x="354.0" y="289" font-size="12">0.353553</text>
+<rect x="150" y="316" width="79.1" height="16" fill="#8a6d2f"/><text x="146" y="329" text-anchor="end" font-size="12">e 193/71</text><text x="235.1" y="329" font-size="12">0.141303</text>
+<rect x="150" y="344" width="273.5" height="16" fill="#8a6d2f"/><text x="146" y="357" text-anchor="end" font-size="12">e 1264/465</text><text x="429.5" y="357" font-size="12">0.488359</text>
+<text x="24" y="436" font-size="12" font-family="monospace" fill="#55534a">phi encosta no teto de Hurwitz: é o pior aproximável. 355/113 quase some.</text>
+</svg>

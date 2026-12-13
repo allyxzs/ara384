@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="240" viewBox="0 0 820 240">
+<rect width="820" height="240" fill="#f4f1e8"/>
+<text x="60" y="58" font-size="34" font-family="monospace" font-weight="bold" fill="#2b2b26">ARA 384</text>
+<text x="60" y="88" font-size="17" font-family="monospace" fill="#55534a">aproximação diofantina · transcendência · Koka</text>
+<text x="760" y="58" text-anchor="end" font-size="17" font-family="monospace" fill="#a33b2e">355/113</text>
+<text x="760" y="88" text-anchor="end" font-size="14" font-family="monospace" fill="#55534a">erro 2.667642e-7</text>
+<rect x="40" y="118" width="740" height="92" fill="#d8d2bf" stroke="#8a8570" stroke-width="2"/>
+<rect x="40" y="118" width="740" height="10" fill="#c4bda4"/>
+<line x1="60" y1="150" x2="60" y2="176" stroke="#3a3a34" stroke-width="1.5"/>
+<text x="60" y="196" text-anchor="middle" font-size="13" font-family="monospace" fill="#3a3a34">0</text>
+<line x1="78" y1="150" x2="78" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="95" y1="150" x2="95" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="112" y1="150" x2="112" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="130" y1="150" x2="130" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="148" y1="150" x2="148" y2="166" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="165" y1="150" x2="165" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="182" y1="150" x2="182" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="200" y1="150" x2="200" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="218" y1="150" x2="218" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="235" y1="150" x2="235" y2="176" stroke="#3a3a34" stroke-width="1.5"/>
+<text x="235" y="196" text-anchor="middle" font-size="13" font-family="monospace" fill="#3a3a34">1</text>
+<line x1="252" y1="150" x2="252" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="270" y1="150" x2="270" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="288" y1="150" x2="288" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="305" y1="150" x2="305" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="322" y1="150" x2="322" y2="166" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="340" y1="150" x2="340" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="358" y1="150" x2="358" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="375" y1="150" x2="375" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="392" y1="150" x2="392" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="410" y1="150" x2="410" y2="176" stroke="#3a3a34" stroke-width="1.5"/>
+<text x="410" y="196" text-anchor="middle" font-size="13" font-family="monospace" fill="#3a3a34">2</text>
+<line x1="428" y1="150" x2="428" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="445" y1="150" x2="445" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="462" y1="150" x2="462" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="480" y1="150" x2="480" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="498" y1="150" x2="498" y2="166" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="515" y1="150" x2="515" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="532" y1="150" x2="532" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="550" y1="150" x2="550" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="568" y1="150" x2="568" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="585" y1="150" x2="585" y2="176" stroke="#3a3a34" stroke-width="1.5"/>
+<text x="585" y="196" text-anchor="middle" font-size="13" font-family="monospace" fill="#3a3a34">3</text>
+<line x1="602" y1="150" x2="602" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="620" y1="150" x2="620" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="638" y1="150" x2="638" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="655" y1="150" x2="655" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="672" y1="150" x2="672" y2="166" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="690" y1="150" x2="690" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="708" y1="150" x2="708" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="725" y1="150" x2="725" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="742" y1="150" x2="742" y2="159" stroke="#3a3a34" stroke-width="1.5"/>
+<line x1="760" y1="150" x2="760" y2="176" stroke="#3a3a34" stroke-width="1.5"/>
+<text x="760" y="196" text-anchor="middle" font-size="13" font-family="monospace" fill="#3a3a34">4</text>
+<path d="M300 118 L300 96 L340 96 L340 118" fill="none" stroke="#3d5a73" stroke-width="7"/>
+<path d="M470 118 L470 96 L430 96 L430 118" fill="none" stroke="#a33b2e" stroke-width="7"/>
+<line x1="385" y1="92" x2="385" y2="210" stroke="#a33b2e" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="60" y="232" font-size="13" font-family="monospace" fill="#55534a">a medida exata do quase — paquímetro sobre pi</text>
+</svg>
