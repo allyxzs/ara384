@@ -1,0 +1,24 @@
+#!/bin/sh
+# ARA 384 — Aproximação diofantina e transcendência em Koka.
+# Localiza o Koka: $KOKA_BIN, ~/koka-ara384/bin/koka ou "koka" do PATH.
+# Compila src/ara384.kk uma vez para build/ara384-bin (recompila se a
+# fonte for mais nova) e executa o binário. TMPDIR próprio evita /tmp cheio.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$DIR/build/ara384-bin"
+SRC="$DIR/src/ara384.kk"
+if [ ! -x "$BIN" ] || [ "$SRC" -nt "$BIN" ]; then
+    if [ -n "${KOKA_BIN:-}" ]; then
+        KOKA=$KOKA_BIN
+    elif [ -n "${HOME:-}" ] && [ -x "$HOME/koka-ara384/bin/koka" ]; then
+        KOKA=$HOME/koka-ara384/bin/koka
+    elif [ -x /home/hatch/koka-ara384/bin/koka ]; then
+        KOKA=/home/hatch/koka-ara384/bin/koka
+    else
+        KOKA=koka
+    fi
+    mkdir -p "$DIR/build/tmp"
+    TMPDIR="$DIR/build/tmp" "$KOKA" --console=raw -v0 \
+        --builddir="$DIR/build/.koka" -o "$BIN" "$SRC" >&2
+fi
+exec "$BIN" "$@"
